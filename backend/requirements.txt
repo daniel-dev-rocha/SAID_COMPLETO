@@ -5,9 +5,10 @@ uvicorn[standard]==0.32.1
 # --- Validación de datos ---
 pydantic==2.10.3
 pydantic-settings==2.6.1
+email-validator==2.2.0
 
 # --- Conexión a PostgreSQL ---
-psycopg2==2.9.10
+psycopg2-binary==2.9.10
 
 # --- Seguridad (hash de contraseñas y tokens de sesión) ---
 passlib[bcrypt]==1.7.4

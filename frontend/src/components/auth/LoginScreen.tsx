@@ -33,7 +33,7 @@ export default function LoginScreen() {
     <div className="auth-screen">
       <div className="auth-card">
         <div className="auth-logo">
-          <div className="auth-logo-icon"><img src="/public/said_logo.jpeg" alt="logo-icon" /></div>
+          <div className="auth-logo-icon"><img src="/said_logo.jpeg" alt="logo-icon" /></div>
           <div className="auth-logo-title">SAID</div>
           <div className="auth-logo-sub">Sistema de Aprendizaje Interactivo Digital</div>
         </div>
